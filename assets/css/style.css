@@ -226,44 +226,81 @@ figcaption { font-size: 0.86rem; color: var(--muted); margin-top: 10px; }
   background: var(--gfp); box-shadow: 0 0 0 4px rgba(53, 208, 127, 0.18);
 }
 
-/* ---------- history: a centred line with entries left and right ---------- */
+/* ---------- history: years on a horizontal line, details in a panel on hover ----------
+   Without the script the list is a plain column with every detail visible. */
 .section-head-center { margin-left: auto; margin-right: auto; text-align: center; }
 .section-head-center .lead { margin-left: auto; margin-right: auto; }
-.history { list-style: none; margin: 0 auto; padding: 0; position: relative; max-width: 980px; }
-.history::before {
-  content: ""; position: absolute; left: 50%; top: 6px; bottom: 150px; width: 2px; margin-left: -1px;
-  background: linear-gradient(180deg, var(--lilac) 0%, var(--blue) 70%, var(--gfp) 100%);
-}
-.history li { position: relative; width: 50%; padding: 0 44px 34px 0; text-align: right; }
-.history li:nth-child(even) { margin-left: 50%; padding: 0 0 34px 44px; text-align: left; }
-.history li::before {
-  content: ""; position: absolute; top: 6px; right: -8px; width: 16px; height: 16px; border-radius: 50%;
-  background: var(--card); border: 3px solid var(--blue); box-shadow: 0 0 0 5px var(--paper);
-}
-.history li:nth-child(even)::before { right: auto; left: -8px; }
-.h-year { display: block; font: 600 clamp(1.7rem, 2.6vw, 2.2rem)/1 var(--font-head); letter-spacing: -0.02em; color: var(--blue-deep); margin-bottom: 8px; }
-.history h3 { font-size: 1.12rem; margin-bottom: 6px; }
-.history p { margin: 0; color: var(--muted); font-size: 0.97rem; }
-.history cite { display: block; margin-top: 8px; font-style: normal; font-size: 0.8rem; letter-spacing: 0.02em; color: #7a879c; }
-.history .h-uppsala::before { background: var(--blue); }
-.history .h-uppsala .h-year { color: var(--blue); }
-.history .h-future {
-  width: min(560px, 100%); margin: 26px auto 0; padding: 30px 32px 28px; text-align: center;
-  background: var(--card); border: 1.5px dashed #9fd9bb; border-radius: var(--r); box-shadow: var(--shadow);
-}
-.history .h-future::before { top: -9px; left: 50%; right: auto; margin-left: -8px; border-color: var(--gfp); box-shadow: 0 0 0 5px var(--paper); }
-.history .h-future .h-year { color: #0f7d47; }
+.history { list-style: none; margin: 0; padding: 0; }
+.history li { margin-bottom: 22px; }
+.h-item { display: block; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: default; }
+.h-year { display: block; font: 600 1.5rem/1 var(--font-head); letter-spacing: -0.02em; color: var(--blue-deep); }
+.h-title { display: none; }
+.h-detail h3, .history-panel h3 { font-size: 1.08rem; margin: 4px 0 4px; }
+.history-panel p { font-size: 0.95rem; }
+#history { padding: clamp(40px, 5vw, 64px) 0; }
+#history .section-head { margin-bottom: 14px; }
+#history h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+#history .lead { font-size: 1rem; margin-bottom: 0; }
+.h-detail p, .history-panel p { margin: 0; color: var(--muted); }
+.h-detail cite, .history-panel cite { display: block; margin-top: 6px; font-style: normal; font-size: 0.8rem; letter-spacing: 0.02em; color: #7a879c; }
 .h-tag {
-  display: inline-block; margin-bottom: 12px; padding: 4px 12px; border-radius: 999px;
-  font: 600 0.72rem/1.4 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase;
+  display: inline-block; margin-bottom: 4px; padding: 4px 10px; border-radius: 999px;
+  font: 600 0.68rem/1.4 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase;
   color: #0f7d47; background: #e3f7ec;
 }
-@media (max-width: 760px) {
-  .history::before { left: 7px; bottom: auto; height: calc(100% - 260px); }
-  .history li, .history li:nth-child(even) { width: 100%; margin-left: 0; padding: 0 0 30px 36px; text-align: left; }
-  .history li::before, .history li:nth-child(even)::before { left: 0; right: auto; }
-  .history .h-future { margin-top: 10px; padding: 28px 22px 24px; text-align: center; }
-  .history .h-future::before { left: 50%; }
+.history-panel, .history-nav { display: none; }
+
+.js .h-detail { display: none; }
+.js .history { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); }
+.js .history li { position: relative; margin: 0; display: grid; grid-template-rows: 76px 26px 76px; }
+/* the line and the dots */
+.js .history li::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; margin-top: -1px; background: #9dbfe6; }
+.js .history li:first-child::after { left: 50%; }
+.js .history li:last-child::after { right: 50%; background: repeating-linear-gradient(90deg, var(--gfp) 0 6px, transparent 6px 11px); }
+.js .history li::before {
+  content: ""; position: absolute; z-index: 1; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%;
+  background: var(--card); border: 3px solid var(--blue); box-shadow: 0 0 0 4px var(--paper); transition: transform 0.15s, background 0.15s;
+}
+.js .history .h-uppsala::before { background: var(--blue); }
+.js .history .h-future::before { border-color: var(--gfp); }
+.js .history li.is-active::before { transform: scale(1.35); background: var(--blue); }
+.js .history .h-future.is-active::before { background: var(--gfp); }
+/* the labels, alternating above and below */
+.js .h-item {
+  position: relative; grid-row: 1; align-self: end; justify-self: center; width: 100%; padding: 8px 4px 12px;
+  text-align: center; cursor: pointer; border-radius: var(--r-sm); transition: background 0.15s;
+}
+.js .history li:nth-child(even) .h-item { grid-row: 3; align-self: start; padding: 12px 4px 8px; }
+.js .h-item::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 8px; margin-left: -1px; background: #9dbfe6; }
+.js .history li:nth-child(even) .h-item::after { top: auto; bottom: 100%; }
+.js .h-item:hover, .js .is-active .h-item { background: var(--sun); }
+.js .h-year { font-size: 1.3rem; }
+.js .is-active .h-year { color: var(--blue); }
+.js .h-future .h-year { color: #0f7d47; }
+.js .h-title { display: block; margin-top: 5px; font-size: 0.76rem; line-height: 1.3; color: var(--muted); }
+
+.js .history-panel {
+  display: block; position: relative; max-width: 720px; min-height: 172px; margin: 14px auto 0; padding: 18px 28px 18px; text-align: center;
+  background: var(--card); border: var(--stroke); border-radius: var(--r); box-shadow: var(--shadow);
+}
+.history-panel .hp-year { display: block; font: 600 1.7rem/1 var(--font-head); letter-spacing: -0.02em; color: var(--blue-deep); margin-bottom: 2px; }
+.history-panel.is-uppsala { border-color: var(--blue); }
+.history-panel.is-uppsala .hp-year { color: var(--blue); }
+.history-panel.is-future { border: 1.5px dashed #86cfa9; }
+.history-panel.is-future .hp-year { color: #0f7d47; }
+.js .history-nav { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 12px; color: var(--muted); font-size: 0.85rem; }
+.h-btn {
+  width: 36px; height: 36px; border-radius: 50%; border: var(--stroke); background: var(--card); color: var(--ink);
+  font: 600 1.1rem/1 var(--font-body); cursor: pointer; box-shadow: var(--shadow); transition: background 0.2s, color 0.2s, opacity 0.2s;
+}
+.h-btn:hover { background: var(--ink); color: #fff; }
+.h-btn:disabled { opacity: 0.35; cursor: default; background: var(--card); color: var(--ink); }
+
+/* narrower screens: the line scrolls sideways, the panel stays put */
+@media (max-width: 1040px) {
+  .js .history-scroll { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: #b5c7de transparent; padding-bottom: 8px; }
+  .js .history { grid-template-columns: repeat(13, 112px); width: max-content; margin: 0 auto; }
+  .js .history-panel { padding: 16px 18px 16px; min-height: 200px; }
 }
 
 /* ---------- outlook ---------- */
