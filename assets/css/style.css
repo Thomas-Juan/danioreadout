@@ -1,25 +1,26 @@
 /* DanioReadout — styles
-   Tokens first. The look borrows lightly from Moebius (Jean Giraud): clear ink
-   outlines, flat pastel colour, hard offset shadows, a desert horizon under a
-   dusk sky. Brand colours stay: zebrafish blue and GFP green. */
+   Tokens first. Blue is the dominant colour: deep navy, zebrafish blue and pale
+   blue tints, with GFP green as the one accent. The drawing style borrows lightly
+   from Moebius (Jean Giraud): clear ink outlines, flat colour, hard offset
+   shadows, a horizon line under the hero. */
 
 :root {
-  --ink: #16213f;
-  --ink-2: #1f2c55;
-  --paper: #faf5e9;
-  --card: #fffdf8;
-  --sand: #f2e7d0;
-  --text: #1b2440;
-  --muted: #545c75;
-  --muted-dark: #b9c1dc;
+  --ink: #0b2540;
+  --ink-2: #123257;
+  --paper: #f6f9fd;
+  --card: #ffffff;
+  --sand: #e3edf9;
+  --text: #18263a;
+  --muted: #51607a;
+  --muted-dark: #b3c4dc;
   --line-dark: rgba(255, 255, 255, 0.22);
   --blue: #2f78c4;
   --blue-deep: #1d5a99;
   --gfp: #35d07f;
-  --sky: #9fd6d2;
-  --peach: #f4b995;
-  --lilac: #c9bde8;
-  --sun: #f7d67a;
+  --sky: #8fc0f0;
+  --peach: #2f78c4;
+  --lilac: #b9d3f2;
+  --sun: #cfe3f9;
 
   --font-head: "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -87,7 +88,7 @@ ul, ol { padding-left: 1.2em; }
 /* ---------- header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50; height: var(--head-h);
-  background: rgba(250, 245, 233, 0.94); backdrop-filter: blur(12px);
+  background: rgba(246, 249, 253, 0.94); backdrop-filter: blur(12px);
   border-bottom: 1.5px solid transparent; transition: border-color 0.2s;
 }
 .site-header.scrolled { border-bottom-color: var(--ink); }
@@ -129,24 +130,24 @@ ul, ol { padding-left: 1.2em; }
 /* ---------- hero: dusk sky over a desert horizon ---------- */
 .hero {
   position: relative; overflow: hidden; color: #e6eaf7;
-  background: linear-gradient(180deg, #131c38 0%, #1d2a57 48%, #3d4489 82%, #7a6fb8 100%);
+  background: linear-gradient(180deg, #081c33 0%, #0b2540 40%, #164b84 82%, #2f78c4 100%);
   padding: clamp(44px, 7vw, 88px) 0 0;
 }
 .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 64px); align-items: center; }
 .hero h1 { color: #fff; font-size: clamp(2.1rem, 4.4vw, 3.5rem); letter-spacing: -0.025em; margin-bottom: 0.4em; }
 .hero h1 .gfp { color: var(--gfp); }
-.hero-lead { font-size: 1.12rem; color: #cdd4ec; max-width: 34em; }
+.hero-lead { font-size: 1.12rem; color: #cfdcee; max-width: 34em; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .hero-art { margin: 0; }
 .hero-art img {
-  width: 100%; border-radius: var(--r); border: 1.5px solid #fdf6e3;
+  width: 100%; border-radius: var(--r); border: 1.5px solid #ffffff;
   box-shadow: 10px 10px 0 var(--sky);
 }
 .horizon { display: block; width: 100%; height: clamp(70px, 9vw, 130px); margin-top: clamp(28px, 5vw, 56px); }
 .horizon path, .horizon circle { stroke: var(--ink); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
-.hz-sun { fill: var(--sun); }
-.hz-far { fill: var(--lilac); }
-.hz-mid { fill: var(--peach); }
+.hz-sun { fill: var(--gfp); }
+.hz-far { fill: #5d9bdb; }
+.hz-mid { fill: #a9cdf3; }
 .hz-near { fill: var(--sand); }
 
 .stats-band { background: var(--sand); color: var(--ink); border-bottom: var(--stroke); margin-top: -1px; }
@@ -170,7 +171,7 @@ ul, ol { padding-left: 1.2em; }
 .section { padding: clamp(56px, 8vw, 104px) 0; }
 .section-tint {
   background-color: var(--sand);
-  background-image: repeating-linear-gradient(135deg, rgba(22, 33, 63, 0.045) 0 1px, transparent 1px 9px);
+  background-image: repeating-linear-gradient(135deg, rgba(11, 37, 64, 0.05) 0 1px, transparent 1px 9px);
   border-top: var(--stroke); border-bottom: var(--stroke);
 }
 .section-dark { background: var(--ink); color: #e6eaf7; }
@@ -357,7 +358,7 @@ figcaption { font-size: 0.86rem; color: var(--muted); margin-top: 16px; }
   display: grid; place-items: center; font: 600 0.8rem/1 var(--font-head); color: var(--ink); background: var(--sun);
 }
 
-.site-footer { background: #0f1730; color: var(--muted-dark); padding: 40px 0; font-size: 0.92rem; }
+.site-footer { background: #071a2e; color: var(--muted-dark); padding: 40px 0; font-size: 0.92rem; }
 .site-footer a { color: #a9d4ff; }
 .foot { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px 48px; }
 .foot p { margin: 0 0 6px; }
