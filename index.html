@@ -6,26 +6,26 @@
   <title>DanioReadout · Zebrafish service facility, Uppsala University</title>
   <meta name="description" content="DanioReadout is the zebrafish service facility at Uppsala University: CRISPR knock-out and knock-in lines, substance exposure and toxicity tests, cancer xenografts, high-throughput imaging and AI-based image analysis.">
   <link rel="canonical" href="https://danioreadout.com/">
-  <meta name="theme-color" content="#0b2540">
+  <meta name="theme-color" content="#16213f">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DanioReadout">
   <meta property="og:title" content="DanioReadout · Zebrafish models, imaging and AI analysis as a service">
   <meta property="og:description" content="Genome engineering, substance exposure, cancer xenografts and automated imaging in the zebrafish embryo, at Uppsala University.">
   <meta property="og:url" content="https://danioreadout.com/">
-  <meta property="og:image" content="https://danioreadout.com/assets/img/og-image.jpg?v=20261127a">
+  <meta property="og:image" content="https://danioreadout.com/assets/img/og-image.jpg?v=20261127b">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="assets/logo/favicon.svg?v=20261127a" type="image/svg+xml">
-  <link rel="icon" href="assets/logo/favicon-32.png?v=20261127a" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=20261127a">
+  <link rel="icon" href="assets/logo/favicon.svg?v=20261127b" type="image/svg+xml">
+  <link rel="icon" href="assets/logo/favicon-32.png?v=20261127b" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=20261127b">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261127a">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261127b">
 
   <script type="application/ld+json">
   {
@@ -63,8 +63,7 @@
   <header class="site-header">
     <div class="w bar">
       <a class="brand" href="#top" aria-label="DanioReadout, back to top">
-        <img src="assets/logo/mark.svg?v=20261127a" alt="" width="790" height="250" class="brand-mark brand-mark-light">
-        <img src="assets/logo/mark-dark.svg?v=20261127a" alt="" width="790" height="250" class="brand-mark brand-mark-dark">
+        <img src="assets/logo/mark-animated.svg?v=20261127b" alt="" width="790" height="250" class="brand-mark">
         <span class="brand-word">Danio<b>Readout</b></span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -95,17 +94,26 @@
             <a class="btn btn-ghost" href="#contact">Book a meeting</a>
           </div>
         </div>
-        <div class="hero-art">
-          <img src="assets/logo/mark-animated-dark.svg?v=20261127a" alt="Low-poly zebrafish drawn in lines, scanned by a green fluorescent light" width="790" height="250">
-        </div>
+        <figure class="hero-art">
+          <img src="assets/img/hero-zebrafish.jpg?v=20261127b" alt="An adult zebrafish swimming, blue and gold stripes running from gill to tail, other fish blurred behind it" width="1600" height="970" fetchpriority="high">
+        </figure>
       </div>
-      <div class="w">
+      <!-- Horizon: three dune lines in flat colour with an ink outline -->
+      <svg class="horizon" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <circle class="hz-sun" cx="1130" cy="70" r="50"/>
+        <path class="hz-far" d="M0 78 L120 60 L210 66 L330 34 L420 40 L470 62 L640 70 L760 48 L900 58 L1010 30 L1090 36 L1150 64 L1300 52 L1440 70 V130 H0 Z"/>
+        <path class="hz-mid" d="M0 100 C160 70 300 108 470 88 S760 66 930 92 S1250 108 1440 84 V130 H0 Z"/>
+        <path class="hz-near" d="M0 118 C220 96 420 124 660 108 S1100 96 1440 114 V130 H0 Z"/>
+      </svg>
+      <div class="stats-band">
+       <div class="w">
         <ul class="stats" aria-label="The facility in numbers">
           <li><strong>~300</strong><span>zebrafish lines generated since 2015</span></li>
           <li><strong>50+</strong><span>user groups served</span></li>
           <li><strong>~50</strong><span>publications with facility participation</span></li>
           <li><strong>15</strong><span>years in the zebrafish field</span></li>
         </ul>
+       </div>
       </div>
     </section>
 
@@ -122,7 +130,7 @@
             <p>We see every project as a collaboration: you bring the disease or cell model, we bring the zebrafish expertise and technology. Support ranges from full-service solutions to training and supervision for groups that want to work with zebrafish on their own.</p>
           </div>
           <figure class="photo reveal">
-            <img src="assets/img/directors.jpg?v=20261127a" alt="Beata Filipek-Gorniok and Kaska Koltowska in lab coats in front of racks of zebrafish tanks" width="506" height="337" loading="lazy">
+            <img src="assets/img/directors.jpg?v=20261127b" alt="Beata Filipek-Gorniok and Kaska Koltowska in lab coats in front of racks of zebrafish tanks" width="506" height="337" loading="lazy">
             <figcaption>Beata Filipek-Gorniok and Kaska Koltowska run the facility.</figcaption>
           </figure>
         </div>
@@ -152,26 +160,62 @@
 
     <!-- ==================================================================
          WHY ZEBRAFISH
+         Every figure here is recorded with its source in sources/zebrafish-facts.md.
          ================================================================== -->
     <section id="why" class="section section-tint" aria-labelledby="why-title">
       <div class="w">
         <div class="split split-flip">
           <figure class="photo reveal">
-            <img src="assets/img/fish-lines.jpg?v=20261127a" alt="A gloved hand pointing at zebrafish in a transparent tank" width="600" height="400" loading="lazy">
+            <img src="assets/img/fish-lines.jpg?v=20261127b" alt="A gloved hand pointing at zebrafish in a transparent tank" width="600" height="400" loading="lazy">
             <figcaption>Close to 300 zebrafish lines have been developed within DanioReadout.</figcaption>
           </figure>
           <div class="reveal">
-            <p class="eyebrow">The model</p>
+            <p class="eyebrow">Why zebrafish</p>
             <h2 id="why-title">A bridge between cell culture and mouse</h2>
-            <p class="lead">Zebrafish began as a developmental model and are now a complement to rodents for studying the basis of human disease. High-throughput screening at low cost is unique to this organism.</p>
-            <ul class="ticks">
-              <li><strong>Relevant genetics.</strong> About 80 per cent of human disease-related genes have counterparts in zebrafish.</li>
-              <li><strong>Fast.</strong> A functioning heart after 24 hours gives quick answers in cardiovascular studies.</li>
-              <li><strong>Transparent and external.</strong> Embryos develop outside the mother and are see-through, so biological processes can be followed live.</li>
-              <li><strong>Aligned with the 3Rs.</strong> Pilot studies can be run in early embryonic stages, at the cellular level.</li>
-            </ul>
+            <p class="lead">A whole vertebrate, with a beating heart, a liver, a brain and an immune system, small enough to fit in the well of a 96-well plate. You work in a living organism and keep the throughput of a cell assay.</p>
+            <p>Zebrafish began as a model for developmental biology and are now used across disease modelling, drug discovery and toxicology. The evidence below is why research groups and companies add them to their pipeline. Each figure is numbered to its source.</p>
           </div>
         </div>
+
+        <h3 class="facts-head reveal">Close to human biology</h3>
+        <ul class="facts">
+          <li class="fact reveal"><strong>70%</strong><p>of human genes have at least one zebrafish counterpart.<a class="ref" href="#src-1" aria-label="Source 1">1</a></p></li>
+          <li class="fact reveal"><strong>82%</strong><p>of the genes known to be linked to human disease have one too.<a class="ref" href="#src-1" aria-label="Source 1">1</a></p></li>
+          <li class="fact reveal"><strong>Phase II</strong><p>Compounds found in zebrafish screens have reached clinical trials, for Dravet syndrome, hearing loss and blood stem-cell transplants.<a class="ref" href="#src-2" aria-label="Source 2">2</a></p></li>
+          <li class="fact reveal"><strong>91%</strong><p>accuracy in forecasting chemotherapy response, when tumour cells from 55 colorectal cancer patients were tested in zebrafish embryos.<a class="ref" href="#src-3" aria-label="Source 3">3</a></p></li>
+        </ul>
+
+        <h3 class="facts-head reveal">Fast, visible and scalable</h3>
+        <ul class="facts">
+          <li class="fact reveal"><strong>24 hours</strong><p>from fertilisation to a beating heart. Answers in cardiovascular studies come within days.<a class="ref" href="#src-4" aria-label="Source 4">4</a></p></li>
+          <li class="fact reveal"><strong>5 days</strong><p>until all major organs have formed and started working.<a class="ref" href="#src-5" aria-label="Source 5">5</a></p></li>
+          <li class="fact reveal"><strong>200–300</strong><p>embryos a week from a single pair, enough for well-powered experiments and screens.<a class="ref" href="#src-6" aria-label="Source 6">6</a></p></li>
+          <li class="fact reveal"><strong>See-through</strong><p>Embryos develop outside the mother and are transparent, so organs, vessels and labelled cells can be imaged live.<a class="ref" href="#src-4" aria-label="Source 4">4</a></p></li>
+        </ul>
+
+        <h3 class="facts-head reveal">Ethical, accepted and growing</h3>
+        <ul class="facts">
+          <li class="fact reveal"><strong>3R</strong><p>EU animal-research rules protect fish larvae once they feed on their own, at about 5 days for zebrafish. Earlier embryo work supports replacement and reduction.<a class="ref" href="#src-7" aria-label="Source 7">7</a></p></li>
+          <li class="fact reveal"><strong>OECD 236</strong><p>The fish embryo acute toxicity test has been an international test guideline since 2013, and US law no longer requires animal tests before human trials.<a class="ref" href="#src-8" aria-label="Source 8">8</a></p></li>
+          <li class="fact reveal"><strong>5 200</strong><p>scientific papers mentioned zebrafish in 2025, nearly twice as many as in 2015.<a class="ref" href="#src-9" aria-label="Source 9">9</a></p></li>
+          <li class="fact reveal"><strong>7–15%</strong><p>yearly growth forecast for the zebrafish research market, put at roughly USD 130–160 million in 2025 by analysts.<a class="ref" href="#src-10" aria-label="Source 10">10</a></p></li>
+        </ul>
+
+        <details class="sources" id="sources">
+          <summary>Sources</summary>
+          <ol>
+            <li id="src-1">Howe K et al. The zebrafish reference genome sequence and its relationship to the human genome. <em>Nature</em> 2013;496:498–503. <a href="https://doi.org/10.1038/nature12111">doi:10.1038/nature12111</a></li>
+            <li id="src-2">Patton EE, Zon LI, Langenau DM. Zebrafish disease models in drug discovery: from preclinical modelling to clinical trials. <em>Nat Rev Drug Discov</em> 2021;20:611–628. <a href="https://doi.org/10.1038/s41573-021-00210-8">doi:10.1038/s41573-021-00210-8</a></li>
+            <li id="src-3">Costa B et al. Zebrafish Avatar-test forecasts clinical response to chemotherapy in patients with colorectal cancer. <em>Nat Commun</em> 2024;15:4771. <a href="https://doi.org/10.1038/s41467-024-49051-0">doi:10.1038/s41467-024-49051-0</a>. A first study in 55 patients; the authors call for larger trials.</li>
+            <li id="src-4">Uppsala University. <a href="https://www.uu.se/en/staff/disciplinary-domain/medicine-and-pharmacy/news/archive/2026-02-17-danioreadout---a-research-infrastructure-for-zebrafish">DanioReadout – a research infrastructure for zebrafish</a>, 17 February 2026.</li>
+            <li id="src-5">Use of zebrafish in drug discovery toxicology. <em>Chem Res Toxicol</em> 2020;33:95–118. <a href="https://doi.org/10.1021/acs.chemrestox.9b00335">doi:10.1021/acs.chemrestox.9b00335</a></li>
+            <li id="src-6">Max Planck Society. <a href="https://www.mpg.de/10973793/why-do-scientists-investigate-zebra-fish">Why do researchers investigate zebrafish?</a></li>
+            <li id="src-7">Directive 2010/63/EU; Strähle U et al. Zebrafish embryos as an alternative to animal experiments. <em>Reprod Toxicol</em> 2012;33:128–132. <a href="https://doi.org/10.1016/j.reprotox.2011.06.121">doi:10.1016/j.reprotox.2011.06.121</a>. National rules and ethical permits still apply.</li>
+            <li id="src-8">OECD Test Guideline 236, Fish Embryo Acute Toxicity (FET) Test, 2013; FDA Modernization Act 2.0, 2022; FDA, <a href="https://www.fda.gov/news-events/press-announcements/fda-announces-plan-phase-out-animal-testing-requirement-monoclonal-antibodies-and-other-drugs">plan to phase out animal testing requirements</a>, April 2025.</li>
+            <li id="src-9">PubMed, papers with &ldquo;zebrafish&rdquo; or &ldquo;Danio rerio&rdquo; in the title or abstract: 2 737 in 2015 and 5 238 in 2025 (counted November 2026).</li>
+            <li id="src-10">Analyst estimates, which vary between reports (Lucintel; Valuates Reports, 2025).</li>
+          </ol>
+        </details>
       </div>
     </section>
 
@@ -199,7 +243,7 @@
             </li>
           </ol>
           <figure class="photo reveal">
-            <img src="assets/img/workflow-illustration.jpg?v=20261127a" alt="Illustration of the workflow: drugs and cells added to zebrafish embryos in a plate, imaged by a microscope and analysed on a computer" width="600" height="400" loading="lazy">
+            <img src="assets/img/workflow-illustration.jpg?v=20261127b" alt="Illustration of the workflow: drugs and cells added to zebrafish embryos in a plate, imaged by a microscope and analysed on a computer" width="600" height="400" loading="lazy">
             <figcaption>From project consultancy to imaging, analysis and publication support.</figcaption>
           </figure>
         </div>
@@ -256,7 +300,7 @@
             <p class="panel-note">Both systems image live embryos and larvae in 96-well plates, in bright field and green and red fluorescence. Each run is a flat rate of 1 000 SEK plus fish handling at 600 SEK per hour. An image analysis option is available.</p>
             <div class="equip">
               <article class="equip-card">
-                <img src="assets/img/vast.jpg?v=20261127a" alt="The VAST BioImager with its computer screen showing a zebrafish larva" width="600" height="340" loading="lazy">
+                <img src="assets/img/vast.jpg?v=20261127b" alt="The VAST BioImager with its computer screen showing a zebrafish larva" width="600" height="340" loading="lazy">
                 <div>
                   <h4>VAST BioImager <span>Union Biometrica</span></h4>
                   <ul>
@@ -267,7 +311,7 @@
                 </div>
               </article>
               <article class="equip-card">
-                <img src="assets/img/acquifer.jpg?v=20261127a" alt="The Acquifer imaging machine next to its computer screen" width="600" height="271" loading="lazy">
+                <img src="assets/img/acquifer.jpg?v=20261127b" alt="The Acquifer imaging machine next to its computer screen" width="600" height="271" loading="lazy">
                 <div>
                   <h4>Acquifer Imaging Machine <span>Bruker</span></h4>
                   <ul>
@@ -280,7 +324,7 @@
               </article>
             </div>
             <figure class="wide-fig">
-              <img src="assets/img/live-imaging.jpg?v=20261127a" alt="Left: lateral bright-field images of 2 and 5 day old zebrafish with automatic area recognition. Right: fluorescent image of a double transgenic trunk, vessels in red and green" width="598" height="141" loading="lazy">
+              <img src="assets/img/live-imaging.jpg?v=20261127b" alt="Left: lateral bright-field images of 2 and 5 day old zebrafish with automatic area recognition. Right: fluorescent image of a double transgenic trunk, vessels in red and green" width="598" height="141" loading="lazy">
               <figcaption>Example images from the VAST system: lateral views of 2 and 5 dpf embryos with automated area recognition, and a fluorescent image of a double transgenic trunk at 5 dpf.</figcaption>
             </figure>
           </div>
@@ -291,12 +335,12 @@
             <p class="panel-note">Substance exposure on embryos, read out by automated imaging and image analysis. Contact us for pricing.</p>
             <div class="duo">
               <article class="duo-card">
-                <img src="assets/img/fet.jpg?v=20261127a" alt="Two zebrafish embryos with organ outlines traced automatically by image analysis" width="600" height="232" loading="lazy">
+                <img src="assets/img/fet.jpg?v=20261127b" alt="Two zebrafish embryos with organ outlines traced automatically by image analysis" width="600" height="232" loading="lazy">
                 <h4>Fish embryo acute toxicity (FET)</h4>
                 <p>Based on an adapted Test Guideline 236, designed to determine the acute toxicity of chemicals on embryonic stages of fish. It is recommended by the EU grant committee as an intermediate step between in vitro work and in vivo mouse studies.</p>
               </article>
               <article class="duo-card">
-                <img src="assets/img/cardiotox.jpg?v=20261127a" alt="A control and a compound-treated embryo at 5 dpf with heart-rate traces below each, the treated trace flattened" width="599" height="239" loading="lazy">
+                <img src="assets/img/cardiotox.jpg?v=20261127b" alt="A control and a compound-treated embryo at 5 dpf with heart-rate traces below each, the treated trace flattened" width="599" height="239" loading="lazy">
                 <h4>Cardiotoxicity test</h4>
                 <p>Determines the cardiac toxicity of chemicals on the embryonic fish heart. The heart area is detected automatically, and heart rate and contraction intensity are measured from video recordings. Shown: control (left) and compound-treated embryo (right) at 5 dpf.</p>
               </article>
@@ -322,12 +366,12 @@
                 </article>
               </div>
               <figure class="tall-fig">
-                <img src="assets/img/xenograft.jpg?v=20261127a" alt="Top: dorsal view of a zebrafish head with green labelled medulloblastoma cells in the brain ventricle. Bottom: tail with green breast cancer cells next to red macrophages" width="450" height="599" loading="lazy">
+                <img src="assets/img/xenograft.jpg?v=20261127b" alt="Top: dorsal view of a zebrafish head with green labelled medulloblastoma cells in the brain ventricle. Bottom: tail with green breast cancer cells next to red macrophages" width="450" height="599" loading="lazy">
                 <figcaption>Human medulloblastoma cells in the brain ventricle (top); breast cancer cells (green) leaving the vessels and meeting zebrafish macrophages (red) (bottom).</figcaption>
               </figure>
             </div>
             <figure class="wide-fig">
-              <img src="assets/img/tumour-assay.jpg?v=20261127a" alt="Timeline of the tumour growth and metastasis assay over five days, from cell injection at 1 or 2 dpf to imaging at 5 dpf" width="600" height="354" loading="lazy">
+              <img src="assets/img/tumour-assay.jpg?v=20261127b" alt="Timeline of the tumour growth and metastasis assay over five days, from cell injection at 1 or 2 dpf to imaging at 5 dpf" width="600" height="354" loading="lazy">
               <figcaption>Example set-up of a tumour growth and metastasis assay.</figcaption>
             </figure>
           </div>
@@ -357,7 +401,7 @@
               </article>
             </div>
             <figure class="wide-fig">
-              <img src="assets/img/readouts-illustration.jpg?v=20261127a" alt="Illustration: zebrafish embryos exposed to drugs, cancer cells or genome editing, with readouts of heart rate, growth reduction, skeleton malformation, tumour growth and organ increase" width="600" height="339" loading="lazy">
+              <img src="assets/img/readouts-illustration.jpg?v=20261127b" alt="Illustration: zebrafish embryos exposed to drugs, cancer cells or genome editing, with readouts of heart rate, growth reduction, skeleton malformation, tumour growth and organ increase" width="600" height="339" loading="lazy">
               <figcaption>Typical readouts: heart rate, growth reduction, skeletal malformation, tumour growth and metastasis.</figcaption>
             </figure>
           </div>
@@ -367,6 +411,7 @@
           <h3>About the pricing</h3>
           <p>DanioReadout is a service facility at Uppsala University and may not make a profit. Fees are set to cover the full cost, direct and indirect, as required by university and Swedish regulations.</p>
         </div>
+        <p class="services-cta"><a class="btn btn-primary" href="mailto:danioreadout@uu.se?subject=Project%20enquiry">Ask for a quote</a> <span>Not sure which service fits? Describe your question and we will suggest a set-up.</span></p>
       </div>
     </section>
 
@@ -380,7 +425,7 @@
             <p class="eyebrow">Where the fish live</p>
             <h2 id="facility-title">Next to the largest zebrafish facility in Sweden</h2>
             <p class="lead">DanioReadout is based at the Department of Immunology, Genetics and Pathology (IGP) in the Rudbeck Laboratory, and works closely with the zebrafish facility at the Uppsala Biomedical Centre (BMC).</p>
-            <p>That facility, run by the Centre for In Vivo, was inaugurated in 2023 and is one of the most modern in Europe: a central system of 1 800 tanks, robot feeding and live food produced on site. Our focus is on Uppsala University, and we also take part in national collaborations.</p>
+            <p>That facility, run by the Centre for In Vivo, was inaugurated in 2023 and is one of the most modern in Europe: a central system of 1 800 tanks housing around 80 000 fish, with robot feeding and live food produced on site. Our focus is on Uppsala University, and we also take part in national collaborations.</p>
             <ul class="ticks">
               <li><strong>Experience.</strong> A service facility since 2015, formerly the Genome Engineering Zebrafish National SciLifeLab Facility.</li>
               <li><strong>Network.</strong> Collaborations across the Nordic countries and Europe.</li>
@@ -388,7 +433,7 @@
             </ul>
           </div>
           <figure class="photo reveal">
-            <img src="assets/img/aquarium.jpg?v=20261127a" alt="Zebrafish swimming in a blue-lit aquarium" width="966" height="414" loading="lazy">
+            <img src="assets/img/aquarium.jpg?v=20261127b" alt="Zebrafish swimming in a blue-lit aquarium" width="966" height="414" loading="lazy">
             <figcaption>Zebrafish at Uppsala Biomedical Centre.</figcaption>
           </figure>
         </div>
@@ -432,25 +477,25 @@
         </div>
         <ul class="team">
           <li class="person reveal">
-            <img src="assets/team/kaska-koltowska.jpg?v=20261127a" alt="Portrait of Kaska Koltowska" width="360" height="360" loading="lazy">
+            <img src="assets/team/kaska-koltowska.jpg?v=20261127b" alt="Portrait of Kaska Koltowska" width="360" height="360" loading="lazy">
             <h3>Kaska Koltowska, PhD</h3>
             <p class="role">Scientific Director</p>
             <p>Associate Professor at Uppsala University. Active in zebrafish research since her doctoral studies and at research institutions around the world, she builds state-of-the-art facilities that encourage collaboration.</p>
           </li>
           <li class="person reveal">
-            <img src="assets/team/beata-filipek-gorniok.jpg?v=20261127a" alt="Portrait of Beata Filipek-Gorniok" width="360" height="360" loading="lazy">
+            <img src="assets/team/beata-filipek-gorniok.jpg?v=20261127b" alt="Portrait of Beata Filipek-Gorniok" width="360" height="360" loading="lazy">
             <h3>Beata Filipek-Gorniok, PhD</h3>
             <p class="role">Operational Director</p>
             <p>Twelve years with the zebrafish embryonic model and nearly seven with CRISPR/Cas9. Has coordinated projects for more than forty research groups, in genome engineering, developmental studies, disease modelling and cancer cell xenotransplantation.</p>
           </li>
           <li class="person reveal">
-            <img src="assets/team/amin-allalou.jpg?v=20261127a" alt="Portrait of Amin Allalou" width="360" height="360" loading="lazy">
+            <img src="assets/team/amin-allalou.jpg?v=20261127b" alt="Portrait of Amin Allalou" width="360" height="360" loading="lazy">
             <h3>Amin Allalou, PhD</h3>
             <p class="role">Researcher in image analysis and AI</p>
             <p>Long experience of developing image analysis and quantification methods for microscopy data, and of imaging techniques for high-throughput screening in zebrafish.</p>
           </li>
           <li class="person reveal">
-            <img src="assets/team/aleksander-mazurek.jpg?v=20261127a" alt="Portrait of Aleksander Mazurek" width="360" height="360" loading="lazy">
+            <img src="assets/team/aleksander-mazurek.jpg?v=20261127b" alt="Portrait of Aleksander Mazurek" width="360" height="360" loading="lazy">
             <h3>Aleksander Mazurek, MSc</h3>
             <p class="role">Research Assistant</p>
             <p>Specialises in method development and in vivo imaging, with a background in cell and molecular biology: developmental studies, genome editing and advanced imaging workflows.</p>
@@ -515,8 +560,13 @@
           <div class="reveal">
             <p class="eyebrow eyebrow-light">Contact</p>
             <h2 id="contact-title">Does your project need a zebrafish?</h2>
-            <p class="lead">If your research would benefit from an animal model, or your current methods are not giving you the answers you need, book a meeting and we will talk through your project.</p>
-            <p><a class="btn btn-primary" href="mailto:danioreadout@uu.se">danioreadout@uu.se</a></p>
+            <p class="lead">If your research would benefit from an animal model, or your current methods are not giving you the answers you need, book a meeting and we will talk through your project. No previous experience with zebrafish is needed.</p>
+            <ol class="contact-steps">
+              <li>Email us a few lines about your question.</li>
+              <li>We meet and scope the project together.</li>
+              <li>We develop the pipeline in test rounds, then run the full experiment.</li>
+            </ol>
+            <p><a class="btn btn-primary" href="mailto:danioreadout@uu.se?subject=Project%20enquiry">danioreadout@uu.se</a></p>
           </div>
           <div class="contact-card reveal">
             <h3>Visiting address</h3>
@@ -549,10 +599,10 @@
         <p><a href="https://www.uu.se/en/department/immunology-genetics-and-pathology/research/research-infrastructures/danioreadout">Facility page at uu.se</a></p>
         <p><a href="#top">Back to top</a></p>
       </div>
-      <p class="credits">Photos: Robin Widing and Mikael Wallerstedt, Uppsala University. Instrument and assay images from the facility's pages at uu.se.</p>
+      <p class="credits">Photos: Robin Widing and Mikael Wallerstedt, Uppsala University. Swimming zebrafish: Stephen Ward, <a href="https://commons.wikimedia.org/wiki/File:Zebrafish_(53185086821).jpg">Oregon State University</a>, cropped, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>. Instrument and assay images from the facility's pages at uu.se.</p>
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=20261127a"></script>
+  <script src="assets/js/main.js?v=20261127b"></script>
 </body>
 </html>

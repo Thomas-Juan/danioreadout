@@ -66,6 +66,16 @@
   }
 
   /* ------------------------------------------------------------------
+     Source numbers open the folded source list before jumping to it.
+     ------------------------------------------------------------------ */
+  var sources = document.getElementById('sources');
+  if (sources) {
+    document.querySelectorAll('a.ref').forEach(function (a) {
+      a.addEventListener('click', function () { sources.open = true; });
+    });
+  }
+
+  /* ------------------------------------------------------------------
      Service tabs. Without this script every panel is simply shown.
      ------------------------------------------------------------------ */
   var tabs = document.querySelector('[data-tabs]');
