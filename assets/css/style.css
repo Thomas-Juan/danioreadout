@@ -162,7 +162,7 @@ ul, ol { padding-left: 1.2em; }
 }
 
 /* ---------- sections ---------- */
-.section { padding: clamp(56px, 8vw, 104px) 0; }
+.section { padding: clamp(88px, 13vw, 168px) 0; }
 .section-tint {
   background-color: var(--sand);
 }
@@ -237,7 +237,7 @@ figcaption { font-size: 0.86rem; color: var(--muted); margin-top: 10px; }
 .h-title { display: none; }
 .h-detail h3, .history-panel h3 { font-size: 1.08rem; margin: 4px 0 4px; }
 .history-panel p { font-size: 0.95rem; }
-#history { padding: clamp(40px, 5vw, 64px) 0; }
+#history { padding: clamp(72px, 10vw, 136px) 0; }
 #history .section-head { margin-bottom: 14px; }
 #history h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
 #history .lead { font-size: 1rem; margin-bottom: 0; }
