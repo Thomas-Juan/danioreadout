@@ -6,45 +6,72 @@
 <title>DanioReadout | Zebrafish service facility, Uppsala University</title>
 <meta name="description" content="DanioReadout is the zebrafish service facility at Uppsala University: CRISPR knock-out and knock-in lines, substance exposure and toxicity tests, cancer xenografts, high-throughput imaging and AI-based image analysis.">
 <link rel="canonical" href="https://danioreadout.com/">
-<meta name="theme-color" content="#0b2540">
+<meta name="theme-color" content="#0b2347">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DanioReadout">
+<meta property="og:locale" content="en_GB">
 <meta property="og:title" content="DanioReadout | Zebrafish service facility, Uppsala University">
 <meta property="og:description" content="DanioReadout is the zebrafish service facility at Uppsala University: CRISPR knock-out and knock-in lines, substance exposure and toxicity tests, cancer xenografts, high-throughput imaging and AI-based image analysis.">
 <meta property="og:url" content="https://danioreadout.com/">
-<meta property="og:image" content="https://danioreadout.com/assets/img/og-image.jpg?v=20261207c">
+<meta property="og:image" content="https://danioreadout.com/assets/img/og-image.jpg?v=d658d1a2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The DanioReadout logo beside a swimming zebrafish">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/logo/favicon-32.png?v=20261207c" sizes="32x32" type="image/png">
-<link rel="icon" href="assets/logo/favicon-192.png?v=20261207c" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=20261207c">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261207c">
+<link rel="icon" href="assets/logo/favicon-32.png?v=1005486f" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/logo/favicon-192.png?v=994846e7" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=e198f009">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=680d435b">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "ResearchOrganization",
-  "name": "DanioReadout",
-  "alternateName": "DanioReadout zebrafish service facility, Uppsala University",
-  "url": "https://danioreadout.com/",
-  "logo": "https://danioreadout.com/assets/logo/danioreadout-logo.png",
-  "email": "danioreadout@uu.se",
-  "description": "Zebrafish-based service facility offering genome engineering, substance exposure and cancer modelling with high-throughput imaging and AI-based image analysis.",
-  "parentOrganization": {
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "ResearchOrganization",
+   "@id": "https://danioreadout.com/#organization",
+   "name": "DanioReadout",
+   "alternateName": "DanioReadout zebrafish service facility, Uppsala University",
+   "url": "https://danioreadout.com/",
+   "logo": "https://danioreadout.com/assets/logo/danioreadout-logo.png",
+   "image": "https://danioreadout.com/assets/img/og-image.jpg",
+   "email": "danioreadout@uu.se",
+   "description": "Zebrafish-based service facility offering genome engineering, substance exposure and cancer modelling with high-throughput imaging and AI-based image analysis.",
+   "foundingDate": "2015",
+   "sameAs": [
+    "https://www.uu.se/en/department/immunology-genetics-and-pathology/research/research-infrastructures/danioreadout"
+   ],
+   "parentOrganization": {
     "@type": "CollegeOrUniversity",
     "name": "Uppsala University",
-    "department": { "@type": "Organization", "name": "Department of Immunology, Genetics and Pathology" }
-  },
-  "address": {
+    "url": "https://www.uu.se/en",
+    "department": {
+     "@type": "Organization",
+     "name": "Department of Immunology, Genetics and Pathology"
+    }
+   },
+   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Rudbeck Laboratory, Dag Hammarskjölds väg 20",
     "postalCode": "751 85",
     "addressLocality": "Uppsala",
     "addressCountry": "SE"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://danioreadout.com/#website",
+   "url": "https://danioreadout.com/",
+   "name": "DanioReadout",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://danioreadout.com/#organization"
+   }
   }
+ ]
 }
 </script>
 <script>document.documentElement.classList.add('js');</script>
@@ -53,178 +80,235 @@
 <body id="top">
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-header">
-  <div class="bar">
-    <a class="brand" href="index.html">
-      <img src="assets/logo/danioreadout-logo.png?v=20261207c" alt="DanioReadout" width="800" height="365">
-    </a>
-    <p class="brand-sub">Zebrafish service facility<span> &middot; Department of Immunology, Genetics and Pathology, Uppsala University</span></p>
-    <a class="btn btn-primary header-cta" href="contact.html">Contact us</a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="sidenav" aria-label="Menu"><span></span><span></span><span></span></button>
-  </div>
+<header class="mbar">
+  <a class="brand" href="./" aria-label="DanioReadout, home"><picture><source type="image/webp" srcset="assets/logo/danioreadout-logo-320.webp?v=054acfd1 320w, assets/logo/danioreadout-logo.webp?v=154e4eb2 800w" sizes="160px"><img src="assets/logo/danioreadout-logo.png?v=29d8b499" alt="DanioReadout" width="800" height="365"></picture></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="side"><span class="sr-only">Menu</span><i></i><i></i><i></i></button>
 </header>
-
-<div class="shell">
-  <nav class="sidenav" id="sidenav" aria-label="Main">
+<aside class="side" id="side">
+  <a class="brand" href="./" aria-label="DanioReadout, home"><picture><source type="image/webp" srcset="assets/logo/danioreadout-logo-320.webp?v=054acfd1 320w, assets/logo/danioreadout-logo.webp?v=154e4eb2 800w" sizes="160px"><img src="assets/logo/danioreadout-logo.png?v=29d8b499" alt="DanioReadout" width="800" height="365"></picture></a>
+  <nav class="side-nav" aria-label="Main">
     <ul>
-      <li class="on"><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="about.html">About us</a></li>
+      <li class="is-section"><a href="./" aria-current="page">Home</a></li>
+      <li><a href="services.html">Services</a>
+        <ul class="sub">
+          <li><a href="genome-engineering.html">Genome engineering</a></li>
+          <li><a href="live-imaging.html">Live imaging</a></li>
+          <li><a href="toxicity-tests.html">Toxicity tests</a></li>
+          <li><a href="cancer-modelling.html">Cancer modelling</a></li>
+          <li><a href="data-analysis.html">Data analysis</a></li>
+        </ul>
+      </li>
       <li><a href="why-zebrafish.html">Why zebrafish</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li class="sub"><a href="genome-engineering.html">Genome engineering</a></li>
-      <li class="sub"><a href="live-imaging.html">Live imaging</a></li>
-      <li class="sub"><a href="toxicity-tests.html">Toxicity tests</a></li>
-      <li class="sub"><a href="cancer-modelling.html">Cancer modelling</a></li>
-      <li class="sub"><a href="data-analysis.html">Data analysis</a></li>
       <li><a href="equipment.html">Equipment</a></li>
       <li><a href="prices.html">Prices</a></li>
       <li><a href="for-companies.html">For companies</a></li>
-      <li><a href="team.html">Team</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About us</a>
+        <ul class="sub">
+          <li><a href="team.html">Team</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </li>
     </ul>
-    <div class="side-foot">
-      <p>Questions about a project?</p>
-      <p><a href="mailto:danioreadout@uu.se">danioreadout@uu.se</a></p>
-    </div>
   </nav>
+  <a class="btn btn-primary side-cta" href="contact.html"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.6 7.2 12 13l8.4-5.8"/></svg>Contact us</a>
+  <p class="side-foot">Zebrafish service facility<br>IGP, Uppsala University<br><a href="mailto:danioreadout@uu.se">danioreadout@uu.se</a></p>
+</aside>
+<div class="scrim" aria-hidden="true"></div>
 
-  <main id="main">
+<div class="page">
+<main id="main">
     <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow eyebrow-light">Local SciLifeLab &amp; Uppsala University (IGP) service platform</p>
-        <h1>Zebrafish models, imaging and AI analysis, <span class="gfp">as a service</span></h1>
-        <p class="hero-lead">DanioReadout provides a full, customised genome engineering and substance exposure service, integrated with phenotypic evaluation in the intact zebrafish embryo.</p>
-        <p class="hero-cta">
-          <a class="btn btn-primary" href="services.html">See our services</a>
-          <a class="btn btn-ghost" href="prices.html">Prices</a>
-        </p>
-      </div>
-      <figure class="hero-art">
-        <img src="assets/img/hero-zebrafish.jpg?v=20261207c" alt="An adult zebrafish swimming, blue and gold stripes running from gill to tail" width="1600" height="970" fetchpriority="high">
-      </figure>
-    </section>
-
-    <ul class="stats" aria-label="The facility in numbers">
-      <li><strong>~300</strong><span>zebrafish lines generated since 2015</span></li>
-      <li><strong>50+</strong><span>user groups served</span></li>
-      <li><strong>~50</strong><span>publications with facility participation</span></li>
-      <li><strong>15</strong><span>years in the zebrafish field</span></li>
-    </ul>
-
-    <section class="block">
-      <p class="eyebrow">What we do</p>
-      <h2>Three service areas, one imaging and analysis pipeline</h2>
-      <p class="lead">Our three main service areas are the modelling of human genetic diseases, substance exposure studies and human cancer modelling. All of them are integrated with a unique, in-house developed automated image capture pipeline and data analysis using artificial intelligence.</p>
-      <div class="tiles">
-        <a class="tile" href="genome-engineering.html">
-          <h3>Genome engineering</h3>
-          <p>CRISPR knock-out and knock-in lines made to order, from target validation to verified mutant lines.</p>
-          <span class="more">Packages and prices</span>
-        </a>
-        <a class="tile" href="live-imaging.html">
-          <h3>Live imaging</h3>
-          <p>High-throughput imaging of embryos and larvae in 96-well plates, in bright field and fluorescence.</p>
-          <span class="more">Imaging systems</span>
-        </a>
-        <a class="tile" href="toxicity-tests.html">
-          <h3>Toxicity tests</h3>
-          <p>Fish embryo acute toxicity (FET) and cardiotoxicity, read out by automated imaging.</p>
-          <span class="more">The tests</span>
-        </a>
-        <a class="tile" href="cancer-modelling.html">
-          <h3>Cancer modelling</h3>
-          <p>Human cancer cell xenografts in the embryo, with tumour growth and metastasis assays.</p>
-          <span class="more">The two steps</span>
-        </a>
-        <a class="tile" href="data-analysis.html">
-          <h3>Data analysis</h3>
-          <p>Analysis tailored to your research question. Four hours are included in every project.</p>
-          <span class="more">Analysis</span>
-        </a>
-        <a class="tile" href="why-zebrafish.html">
-          <h3>Why zebrafish</h3>
-          <p>A whole vertebrate with the throughput of a cell assay, and what the evidence says.</p>
-          <span class="more">The model</span>
-        </a>
+      <div class="hero-media"><picture><source type="image/webp" srcset="assets/img/hero-zebrafish-640.webp?v=5ebce110 640w, assets/img/hero-zebrafish-1000.webp?v=3133527c 1000w, assets/img/hero-zebrafish.webp?v=23a91965 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="assets/img/hero-zebrafish.jpg?v=16d9dca9" alt="An adult zebrafish swimming, blue and gold stripes running from gill to tail" width="1600" height="970" fetchpriority="high"></picture></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Local SciLifeLab &amp; Uppsala University (IGP) service platform</p>
+          <h1>Zebrafish models, imaging and AI analysis, <em>as a service</em></h1>
+          <p class="hero-lead">DanioReadout provides a full, customised genome engineering and substance exposure service, integrated with phenotypic evaluation in the intact zebrafish embryo.</p>
+          <p class="btn-row">
+            <a class="btn btn-light" href="contact.html">Discuss your project</a>
+            <a class="btn btn-ghost" href="services.html">Explore our services</a>
+          </p>
+          <ul class="hero-points">
+            <li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No previous zebrafish experience needed</li>
+            <li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>From project consultancy to analysed data</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section class="block split">
-      <div>
-        <p class="eyebrow">How we work</p>
-        <h2>We see every project as a collaboration</h2>
-        <p>&ldquo;Our mission is to support research at Uppsala University. Anyone interested in using zebrafish in their project can turn to us, regardless of their previous experience with the model,&rdquo; says Beata Filipek-Gorniok, Operational Director.</p>
-        <p>Support ranges from full-service solutions to training and supervision for groups that wish to work independently with zebrafish. We contribute the zebrafish expertise and technology; the research group contributes its disease or cell model.</p>
-        <p><a class="more" href="services.html">How a project runs</a></p>
+    <div class="stats-band">
+      <div class="wrap">
+        <ul class="stats" aria-label="The facility in numbers">
+          <li><strong>~300</strong><span>zebrafish lines generated since 2015</span></li>
+          <li><strong>50+</strong><span>user groups served</span></li>
+          <li><strong>~50</strong><span>publications with facility participation</span></li>
+          <li><strong>15</strong><span>years in the zebrafish field</span></li>
+        </ul>
       </div>
-      <figure class="photo">
-        <img src="assets/img/beata-lab.jpg?v=20261207c" alt="Beata Filipek-Gorniok in a lab coat, holding up a transparent zebrafish tank" width="1400" height="1050" loading="lazy" decoding="async">
-      </figure>
-    </section>
+    </div>
 
-    <section class="block">
-      <p class="eyebrow">What we read out</p>
-      <h2>From the gene or the compound to the measured phenotype</h2>
-      <figure class="fig">
-        <img src="assets/img/readouts-illustration.jpg?v=20261207c" alt="Illustration: zebrafish embryos exposed to drugs, cancer cells or genome editing, with readouts of heart rate, growth reduction, skeleton malfunction, tumour growth and metastasis, and organ size" width="1400" height="786" loading="lazy" decoding="async">
-      </figure>
-    </section>
-
-    <section class="block">
-      <p class="eyebrow">Watch</p>
-      <h2>DanioReadout in short</h2>
-      <p>Our video abstract shows the facility and the workflow behind the services.</p>
-      <p><a class="btn btn-dark" href="https://www.youtube.com/watch?v=6j0fGAiP9ao">Watch the video abstract</a></p>
-    </section>
-
-    <section class="block">
-      <p class="eyebrow">In the news</p>
-      <h2>Read more at uu.se</h2>
-      <ul class="news">
-        <li>
-          <time datetime="2026-02-17">17 February 2026</time>
-          <a href="https://www.uu.se/en/staff/disciplinary-domain/medicine-and-pharmacy/news/archive/2026-02-17-danioreadout---a-research-infrastructure-for-zebrafish">DanioReadout &ndash; a research infrastructure for zebrafish</a>
-          <p>How the facility supports zebrafish research at Uppsala University, from new lines to high-throughput imaging.</p>
-        </li>
-        <li>
-          <time datetime="2023-09-27">27 September 2023</time>
-          <a href="https://www.uu.se/en/department/immunology-genetics-and-pathology/news/news-2022-2023/2023-09-27-igp-to-get-new-service-facility">IGP to get new service facility</a>
-          <p>DanioReadout moves its operation to the Department of Immunology, Genetics and Pathology.</p>
-        </li>
-      </ul>
-    </section>
-
-    <aside class="callout">
-      <div>
-        <h2>Does your project need a zebrafish?</h2>
-        <p>Describe your question in a few lines and we will suggest a set-up. No previous experience with the model is needed.</p>
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2>Our services, built on one imaging and analysis pipeline</h2>
+          <p class="lead">Our three main service areas are the modelling of human genetic diseases, substance exposure studies and human cancer modelling. All of them are integrated with a unique, in-house developed automated image capture pipeline and data analysis using artificial intelligence.</p>
+        </div>
+        <div class="grid g3">
+          <a class="card" href="genome-engineering.html">
+            <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2c0 5 8 5 8 10s-8 5-8 10M16 2c0 5-8 5-8 10s8 5 8 10M9.6 5h4.8M9.6 19h4.8M9 9.5h6M9 14.5h6"/></svg></span>
+            <h3>Genome engineering</h3>
+            <p>CRISPR knock-out and knock-in lines made to order, from target validation to verified mutant lines.</p>
+            <span class="more">Packages and prices</span>
+          </a>
+          <a class="card" href="toxicity-tests.html">
+            <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.2 8.6A1.6 1.6 0 0 0 6.2 20h11.6a1.6 1.6 0 0 0 1.4-2.4L14 9V3M7.6 14h8.8"/></svg></span>
+            <h3>Toxicity tests</h3>
+            <p>Substance exposure with fish embryo acute toxicity (FET) and cardiotoxicity tests, read out by automated imaging.</p>
+            <span class="more">The tests</span>
+          </a>
+          <a class="card" href="cancer-modelling.html">
+            <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="4.2"/><circle cx="16.4" cy="14" r="3.3"/><circle cx="8.6" cy="17.6" r="2.3"/><circle cx="9" cy="9" r="1"/></svg></span>
+            <h3>Cancer modelling</h3>
+            <p>Human cancer cell xenografts in the embryo, with tumour growth and metastasis assays.</p>
+            <span class="more">The two steps</span>
+          </a>
+          <a class="card" href="live-imaging.html">
+            <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3.6"/></svg></span>
+            <h3>Live imaging</h3>
+            <p>High-throughput imaging of embryos and larvae in 96-well plates, in bright field and fluorescence.</p>
+            <span class="more">Imaging systems</span>
+          </a>
+          <a class="card" href="data-analysis.html">
+            <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4v16h16M8 15l3.5-4 3 2.5L19 8"/></svg></span>
+            <h3>Data analysis</h3>
+            <p>Analysis tailored to your research question. Four hours are included in every project.</p>
+            <span class="more">Analysis</span>
+          </a>
+          <a class="card card-accent" href="prices.html">
+            <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2zM4 20a2 2 0 0 0 2 2h13v-4M8 7h7M8 11h5"/></svg></span>
+            <h3>Published prices</h3>
+            <p>Every package and hourly rate is listed. As a university facility we charge at cost and make no profit.</p>
+            <span class="more">Price list</span>
+          </a>
+        </div>
       </div>
-      <a class="btn btn-primary" href="contact.html">Contact us</a>
-    </aside>
+    </section>
 
-  </main>
-</div>
+    <section class="band band-tint">
+      <div class="wrap split reveal">
+        <div>
+          <p class="eyebrow">What we read out</p>
+          <h2>From the gene or the compound to the measured phenotype</h2>
+          <p>Embryos are genome-edited, exposed to a substance or injected with human cancer cells. They are then imaged automatically, plate by plate, and the images are measured rather than scored by eye.</p>
+          <ul class="ticks">
+            <li>Heart rate and contraction</li>
+            <li>Growth and body shape</li>
+            <li>Skeletal development</li>
+            <li>Tumour growth and metastasis</li>
+            <li>Organ size</li>
+          </ul>
+          <p><a class="more" href="data-analysis.html">How the images are quantified</a></p>
+        </div>
+        <figure class="photo">
+          <picture><source type="image/webp" srcset="assets/img/readouts-illustration-640.webp?v=c7aeaf08 640w, assets/img/readouts-illustration-1000.webp?v=5e2c3c6d 1000w, assets/img/readouts-illustration.webp?v=35f368f4 1400w" sizes="(max-width: 860px) 100vw, 600px"><img src="assets/img/readouts-illustration.jpg?v=1b9b032d" alt="Illustration: zebrafish embryos exposed to drugs, cancer cells or genome editing, with readouts of heart rate, growth reduction, skeleton malfunction, tumour growth and metastasis, and organ size" width="1400" height="786" loading="lazy" decoding="async"></picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap split reveal">
+        <figure class="photo">
+          <picture><source type="image/webp" srcset="assets/img/beata-lab-640.webp?v=59af94c8 640w, assets/img/beata-lab-1000.webp?v=c50cb07e 1000w, assets/img/beata-lab.webp?v=b086f29b 1400w" sizes="(max-width: 860px) 100vw, 600px"><img src="assets/img/beata-lab.jpg?v=4c80b188" alt="Beata Filipek-Gorniok in a lab coat, holding up a transparent zebrafish tank" width="1400" height="1050" loading="lazy" decoding="async"></picture>
+        </figure>
+        <div>
+          <p class="eyebrow">How we work</p>
+          <h2>We see every project as a collaboration</h2>
+          <figure class="pull">
+            <blockquote>&ldquo;Our mission is to support research at Uppsala University. Anyone interested in using zebrafish in their project can turn to us, regardless of their previous experience with the model.&rdquo;</blockquote>
+            <figcaption>Beata Filipek-Gorniok, Operational Director</figcaption>
+          </figure>
+          <p class="mt">Support ranges from full-service solutions to training and supervision for groups that wish to work independently with zebrafish. We contribute the zebrafish expertise and technology; the research group contributes its disease or cell model.</p>
+          <p><a class="more" href="about.html">About the facility</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-tint">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <p class="eyebrow">News and events</p>
+          <h2>DanioReadout at Uppsala University</h2>
+        </div>
+        <ul class="news">
+          <li>
+            <time datetime="2026-02-17">17 February 2026</time>
+            <a href="https://www.uu.se/en/staff/disciplinary-domain/medicine-and-pharmacy/news/archive/2026-02-17-danioreadout---a-research-infrastructure-for-zebrafish" rel="noopener">DanioReadout &ndash; a research infrastructure for zebrafish</a>
+            <p>How the facility supports zebrafish research at Uppsala University, from new lines to high-throughput imaging.</p>
+          </li>
+          <li>
+            <time datetime="2024-04-15">15 April 2024</time>
+            <a href="https://www.uu.se/en/centre/image-analysis/seminars/archive/2024-04-15-danioreadout-a-zebrafish-service-facility-at-uppsala-university---amin-allalou" rel="noopener">Seminar: DanioReadout, a zebrafish service facility at Uppsala University</a>
+            <p>Amin Allalou presents the facility and its image-based quantification pipelines at the Centre for Image Analysis.</p>
+          </li>
+          <li>
+            <time datetime="2023-09-27">27 September 2023</time>
+            <a href="https://www.uu.se/en/department/immunology-genetics-and-pathology/news/news-2022-2023/2023-09-27-igp-to-get-new-service-facility" rel="noopener">IGP to get new service facility</a>
+            <p>DanioReadout is to move its operation to the Department of Immunology, Genetics and Pathology.</p>
+          </li>
+        </ul>
+        <div class="video-card mt">
+          <span class="play"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg></span>
+          <div>
+            <h3>DanioReadout in short</h3>
+            <p>The facility&rsquo;s video, on YouTube.</p>
+          </div>
+          <a class="btn btn-outline plain" href="https://www.youtube.com/watch?v=6j0fGAiP9ao" rel="noopener">Watch on YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap cta">
+        <div>
+          <h2>Does your project need a zebrafish?</h2>
+          <p>Describe your question in a few lines and we will suggest a set-up. No previous experience with the model is needed.</p>
+        </div>
+        <a class="btn btn-light" href="contact.html">Contact us<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+</main>
 
 <footer class="site-footer">
-  <div class="foot">
-    <div>
-      <p class="foot-name">Danio<b>Readout</b></p>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <p class="foot-name">DanioReadout</p>
       <p>Zebrafish service facility<br>Department of Immunology, Genetics and Pathology<br>Uppsala University</p>
     </div>
     <div>
-      <p><a href="mailto:danioreadout@uu.se">danioreadout@uu.se</a></p>
-      <p><a href="https://www.uu.se/en/department/immunology-genetics-and-pathology/research/research-infrastructures/danioreadout">Facility page at uu.se</a></p>
-      <p><a href="contact.html">Contact and address</a></p>
+      <p class="foot-head">Visit and contact</p>
+      <address>Rudbeck Laboratory<br>Dag Hammarskj&ouml;lds v&auml;g 20<br>751 85 Uppsala, Sweden</address>
+      <p><a href="mailto:danioreadout@uu.se">danioreadout@uu.se</a><br><a href="https://www.uu.se/en/department/immunology-genetics-and-pathology/research/research-infrastructures/danioreadout" rel="noopener">Facility page at uu.se</a></p>
     </div>
-    <div>
-      <p><a href="services.html">Services</a></p>
-      <p><a href="prices.html">Prices</a></p>
-      <p><a href="equipment.html">Equipment</a></p>
-    </div>
-    <p class="credits">Images and service descriptions from the DanioReadout offer document and the facility&rsquo;s pages at uu.se. Swimming zebrafish photo: Stephen Ward, <a href="https://commons.wikimedia.org/wiki/File:Zebrafish_(53185086821).jpg">Oregon State University</a>, cropped, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>.</p>
+    <nav aria-label="Footer">
+      <p class="foot-head">Working with us</p>
+      <ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="prices.html">Prices</a></li>
+        <li><a href="for-companies.html">For companies</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-base">
+    <p>&copy; 2026 DanioReadout, Uppsala University &middot; <a href="privacy.html">Privacy and accessibility</a></p>
+    <p class="credits">Images and service descriptions from the DanioReadout service offer and the facility&rsquo;s pages at uu.se. Photos: Robin Widing and Mikael Wallerstedt, Uppsala University. Swimming zebrafish: Stephen Ward, <a href="https://commons.wikimedia.org/wiki/File:Zebrafish_(53185086821).jpg" rel="noopener">Oregon State University</a>, cropped, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>.</p>
   </div>
 </footer>
+</div>
 
-<script src="assets/js/main.js?v=20261207c"></script>
+<script src="assets/js/main.js?v=61ba82ad" defer></script>
 </body>
 </html>
