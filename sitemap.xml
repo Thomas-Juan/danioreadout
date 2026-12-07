@@ -1,7 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://danioreadout.com/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
+  <url><loc>https://danioreadout.com/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/about.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/why-zebrafish.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/services.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/genome-engineering.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/live-imaging.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/toxicity-tests.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/cancer-modelling.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/data-analysis.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/equipment.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/prices.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/for-companies.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/team.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://danioreadout.com/contact.html</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
