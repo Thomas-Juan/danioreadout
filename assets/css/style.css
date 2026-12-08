@@ -38,7 +38,11 @@
   --shadow: 0 1px 2px rgba(11, 35, 71, 0.05), 0 14px 34px -16px rgba(11, 35, 71, 0.26);
   --shadow-lg: 0 2px 6px rgba(11, 35, 71, 0.06), 0 30px 60px -28px rgba(11, 35, 71, 0.4);
   --head-h: 0px;
+  /* only for the small touches: the gold between a zebrafish's stripes, and a second fluorescence channel */
+  --gold: #d9b35c;
+  --magenta: #dc4fb0;
   --mesh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 260' fill='none' stroke='%231b6fe6' stroke-opacity='.16' stroke-linejoin='round'%3E%3Cpath d='M10 150 70 70l70 50-40 80zM70 70l90-40 60 60-80 30zM160 30l110 10-50 50zM270 40l90 50-80 40-60-40zM360 90l50 60-70 40-60-60zM140 120l80-30 60 40-70 70zM100 200l110-0 0 0-70-80zM280 130l60 60-130 10z'/%3E%3Cpath d='M70 70l90-40 60 60z' fill='%231b6fe6' fill-opacity='.07' stroke='none'/%3E%3Cpath d='M270 40l90 50-80 40z' fill='%231b6fe6' fill-opacity='.05' stroke='none'/%3E%3Cpath d='M140 120l70 80-110 0z' fill='%231b6fe6' fill-opacity='.05' stroke='none'/%3E%3C/svg%3E");
+  --plate: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 372 260' fill='none' stroke='%23a9cdfa' stroke-opacity='.3' stroke-width='1.2'%3E%3Crect x='6' y='6' width='360' height='248' rx='16'/%3E%3Ccircle cx='88' cy='116' r='9' fill='%232fd07c' fill-opacity='0.10' stroke='none'/%3E%3Ccircle cx='116' cy='116' r='9' fill='%232fd07c' fill-opacity='0.18' stroke='none'/%3E%3Ccircle cx='144' cy='116' r='9' fill='%232fd07c' fill-opacity='0.27' stroke='none'/%3E%3Ccircle cx='172' cy='116' r='9' fill='%232fd07c' fill-opacity='0.35' stroke='none'/%3E%3Ccircle cx='200' cy='116' r='9' fill='%232fd07c' fill-opacity='0.44' stroke='none'/%3E%3Ccircle cx='228' cy='116' r='9' fill='%232fd07c' fill-opacity='0.53' stroke='none'/%3E%3Ccircle cx='256' cy='116' r='9' fill='%232fd07c' fill-opacity='0.61' stroke='none'/%3E%3Ccircle cx='284' cy='116' r='9' fill='%232fd07c' fill-opacity='0.70' stroke='none'/%3E%3Ccircle cx='312' cy='60' r='9' fill='%23dc4fb0' fill-opacity='0.55' stroke='none'/%3E%3Ccircle cx='144' cy='200' r='9' fill='%23dc4fb0' fill-opacity='0.40' stroke='none'/%3E%3Ccircle cx='60' cy='172' r='9' fill='%23dc4fb0' fill-opacity='0.22' stroke='none'/%3E%3Ccircle cx='32' cy='32' r='9'/%3E%3Ccircle cx='60' cy='32' r='9'/%3E%3Ccircle cx='88' cy='32' r='9'/%3E%3Ccircle cx='116' cy='32' r='9'/%3E%3Ccircle cx='144' cy='32' r='9'/%3E%3Ccircle cx='172' cy='32' r='9'/%3E%3Ccircle cx='200' cy='32' r='9'/%3E%3Ccircle cx='228' cy='32' r='9'/%3E%3Ccircle cx='256' cy='32' r='9'/%3E%3Ccircle cx='284' cy='32' r='9'/%3E%3Ccircle cx='312' cy='32' r='9'/%3E%3Ccircle cx='340' cy='32' r='9'/%3E%3Ccircle cx='32' cy='60' r='9'/%3E%3Ccircle cx='60' cy='60' r='9'/%3E%3Ccircle cx='88' cy='60' r='9'/%3E%3Ccircle cx='116' cy='60' r='9'/%3E%3Ccircle cx='144' cy='60' r='9'/%3E%3Ccircle cx='172' cy='60' r='9'/%3E%3Ccircle cx='200' cy='60' r='9'/%3E%3Ccircle cx='228' cy='60' r='9'/%3E%3Ccircle cx='256' cy='60' r='9'/%3E%3Ccircle cx='284' cy='60' r='9'/%3E%3Ccircle cx='312' cy='60' r='9'/%3E%3Ccircle cx='340' cy='60' r='9'/%3E%3Ccircle cx='32' cy='88' r='9'/%3E%3Ccircle cx='60' cy='88' r='9'/%3E%3Ccircle cx='88' cy='88' r='9'/%3E%3Ccircle cx='116' cy='88' r='9'/%3E%3Ccircle cx='144' cy='88' r='9'/%3E%3Ccircle cx='172' cy='88' r='9'/%3E%3Ccircle cx='200' cy='88' r='9'/%3E%3Ccircle cx='228' cy='88' r='9'/%3E%3Ccircle cx='256' cy='88' r='9'/%3E%3Ccircle cx='284' cy='88' r='9'/%3E%3Ccircle cx='312' cy='88' r='9'/%3E%3Ccircle cx='340' cy='88' r='9'/%3E%3Ccircle cx='32' cy='116' r='9'/%3E%3Ccircle cx='60' cy='116' r='9'/%3E%3Ccircle cx='88' cy='116' r='9'/%3E%3Ccircle cx='116' cy='116' r='9'/%3E%3Ccircle cx='144' cy='116' r='9'/%3E%3Ccircle cx='172' cy='116' r='9'/%3E%3Ccircle cx='200' cy='116' r='9'/%3E%3Ccircle cx='228' cy='116' r='9'/%3E%3Ccircle cx='256' cy='116' r='9'/%3E%3Ccircle cx='284' cy='116' r='9'/%3E%3Ccircle cx='312' cy='116' r='9'/%3E%3Ccircle cx='340' cy='116' r='9'/%3E%3Ccircle cx='32' cy='144' r='9'/%3E%3Ccircle cx='60' cy='144' r='9'/%3E%3Ccircle cx='88' cy='144' r='9'/%3E%3Ccircle cx='116' cy='144' r='9'/%3E%3Ccircle cx='144' cy='144' r='9'/%3E%3Ccircle cx='172' cy='144' r='9'/%3E%3Ccircle cx='200' cy='144' r='9'/%3E%3Ccircle cx='228' cy='144' r='9'/%3E%3Ccircle cx='256' cy='144' r='9'/%3E%3Ccircle cx='284' cy='144' r='9'/%3E%3Ccircle cx='312' cy='144' r='9'/%3E%3Ccircle cx='340' cy='144' r='9'/%3E%3Ccircle cx='32' cy='172' r='9'/%3E%3Ccircle cx='60' cy='172' r='9'/%3E%3Ccircle cx='88' cy='172' r='9'/%3E%3Ccircle cx='116' cy='172' r='9'/%3E%3Ccircle cx='144' cy='172' r='9'/%3E%3Ccircle cx='172' cy='172' r='9'/%3E%3Ccircle cx='200' cy='172' r='9'/%3E%3Ccircle cx='228' cy='172' r='9'/%3E%3Ccircle cx='256' cy='172' r='9'/%3E%3Ccircle cx='284' cy='172' r='9'/%3E%3Ccircle cx='312' cy='172' r='9'/%3E%3Ccircle cx='340' cy='172' r='9'/%3E%3Ccircle cx='32' cy='200' r='9'/%3E%3Ccircle cx='60' cy='200' r='9'/%3E%3Ccircle cx='88' cy='200' r='9'/%3E%3Ccircle cx='116' cy='200' r='9'/%3E%3Ccircle cx='144' cy='200' r='9'/%3E%3Ccircle cx='172' cy='200' r='9'/%3E%3Ccircle cx='200' cy='200' r='9'/%3E%3Ccircle cx='228' cy='200' r='9'/%3E%3Ccircle cx='256' cy='200' r='9'/%3E%3Ccircle cx='284' cy='200' r='9'/%3E%3Ccircle cx='312' cy='200' r='9'/%3E%3Ccircle cx='340' cy='200' r='9'/%3E%3Ccircle cx='32' cy='228' r='9'/%3E%3Ccircle cx='60' cy='228' r='9'/%3E%3Ccircle cx='88' cy='228' r='9'/%3E%3Ccircle cx='116' cy='228' r='9'/%3E%3Ccircle cx='144' cy='228' r='9'/%3E%3Ccircle cx='172' cy='228' r='9'/%3E%3Ccircle cx='200' cy='228' r='9'/%3E%3Ccircle cx='228' cy='228' r='9'/%3E%3Ccircle cx='256' cy='228' r='9'/%3E%3Ccircle cx='284' cy='228' r='9'/%3E%3Ccircle cx='312' cy='228' r='9'/%3E%3Ccircle cx='340' cy='228' r='9'/%3E%3C/svg%3E");
 }
 
 /* ---------- fonts, served from this site ---------- */
@@ -315,10 +319,11 @@ figcaption { font-size: 0.88rem; line-height: 1.5; color: var(--muted); margin-t
 .price-line strong { font: 600 1.25rem/1 var(--font-body); color: var(--ink); margin-right: 4px; }
 
 /* ---------- call to action ---------- */
-.cta-band { background: var(--mesh) right -60px center / 560px auto no-repeat, linear-gradient(120deg, var(--ink) 0%, #124a9a 100%); color: var(--on-dark); }
+/* the dark band before the footer: a 96-well plate in outline, one row of wells lighting up */
+.cta-band { background: var(--plate) right 196px center / auto 76% no-repeat, linear-gradient(120deg, var(--ink) 0%, #124a9a 100%); color: var(--on-dark); }
 .cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; padding-block: clamp(44px, 6vw, 72px); }
-.cta h2 { color: #fff; margin-bottom: 8px; }
-.cta p { margin: 0; color: var(--on-dark-muted); max-width: 620px; font-size: 1.08rem; }
+.cta h2 { color: #fff; margin-bottom: 8px; max-width: 560px; }
+.cta p { margin: 0; color: var(--on-dark-muted); max-width: 540px; font-size: 1.08rem; }
 .cta .btn { flex: none; }
 
 /* ---------- tables ---------- */
@@ -560,7 +565,47 @@ html:not(.js) .js-only { display: none; }
   .side-foot { margin-top: 22px; font-size: 0.9rem; }
   .subnav { display: block; }
 }
+
+/* ---------- small touches ---------- */
+/* portraits of the advisory board */
+.board img { width: 96px; height: 96px; object-fit: cover; border-radius: 50%; margin-bottom: 16px; }
+/* fluorescence: dark microscopy images and portraits light up in GFP green under the pointer */
+.fig-dark img, .person img, .board img { transition: box-shadow 0.35s ease; }
+.fig-dark img:hover { box-shadow: 0 0 0 1px rgba(47, 208, 124, 0.6), -14px 0 40px -6px rgba(47, 208, 124, 0.35), 14px 0 40px -6px rgba(220, 79, 176, 0.3); }
+.person:hover img, .board li:hover img { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--gfp); }
+/* zebrafish stripes along the top of the footer, fading out like a tail */
+.site-footer::before {
+  content: ""; display: block; height: 15px;
+  background: repeating-linear-gradient(180deg, var(--blue) 0 3px, transparent 3px 4px, var(--gold) 4px 5px, transparent 5px 6px);
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.55) 45%, transparent 92%);
+  mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.55) 45%, transparent 92%);
+  opacity: 0.75;
+}
+/* the logo flinches like a startled zebrafish when the pointer touches it, on a click, and on keyboard focus */
+.brand img { transform-origin: 30% 60%; }
+.brand:hover img, .brand:active img, .brand:focus-visible img { animation: flinch 0.5s cubic-bezier(0.3, 0.7, 0.3, 1) 1; }
+@keyframes flinch {
+  0% { transform: none; }
+  14% { transform: translateX(-3px) rotate(-5deg) scale(0.96); }
+  34% { transform: translateX(7px) rotate(3.5deg) scale(1.04); }
+  56% { transform: translateX(-2px) rotate(-1.5deg); }
+  78% { transform: translateX(1px) rotate(0.5deg); }
+  100% { transform: none; }
+}
+/* the fish on the "page not found" page swims across and comes back round */
+.swim { position: relative; height: 64px; margin-top: 30px; overflow: hidden; }
+.swim-fish { position: absolute; top: 4px; left: 100%; width: 150px; height: auto; animation: swim 20s linear infinite; }
+.swim-fish .swim-bob { animation: bob 2.6s ease-in-out infinite alternate; }
+@keyframes swim { from { left: 100%; } to { left: -160px; } }
+@keyframes bob { from { transform: translateY(-2px); } to { transform: translateY(3px); } }
+@media (prefers-reduced-motion: reduce) {
+  .swim-fish { left: 0; animation: none; }
+  .swim-fish .swim-bob { animation: none; }
+}
 @media (max-width: 999px) and (max-height: 879px) { .side-foot { display: none; } }
+@container page (max-width: 985px) {
+  .cta-band { background: linear-gradient(120deg, var(--ink) 0%, #124a9a 100%); }
+}
 @container page (max-width: 1040px) {
   .facts { grid-template-columns: repeat(2, 1fr); }
   .js .history-scroll { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; padding-bottom: 8px; }
