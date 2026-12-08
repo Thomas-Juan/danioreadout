@@ -266,6 +266,15 @@ figcaption { font-size: 0.88rem; line-height: 1.5; color: var(--muted); margin-t
 .fig-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .fig-row .fig { margin-top: 0; }
 .fig-dark img { background: #000; border-color: #000; }
+.fig-s { max-width: 440px; width: 100%; justify-self: center; }
+/* two pictures of different shapes shown in boxes of the same shape; nothing is cut off */
+.fig-even img { aspect-ratio: 4 / 3; object-fit: contain; }
+/* a group of facts with a picture beside it: on the right, on the left, or a narrow one on the right */
+.facts-fig { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 42%); gap: 20px; align-items: start; }
+.facts-fig-left { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
+.facts-fig-slim { grid-template-columns: minmax(0, 1fr) minmax(0, 220px); }
+.facts-fig .facts { grid-template-columns: 1fr 1fr; }
+.facts-fig > * { min-width: 0; }
 .js [data-zoom] { cursor: zoom-in; }
 
 .ticks { list-style: none; padding: 0; margin: 0 0 1.2em; display: grid; gap: 10px; }
@@ -564,6 +573,9 @@ html:not(.js) .js-only { display: none; }
   .steps li::after { display: none; }
   .split, .split-wide { grid-template-columns: 1fr; }
   .split-flip > :first-child { order: 2; }
+  .facts-fig, .facts-fig-left, .facts-fig-slim { grid-template-columns: 1fr; }
+  .facts-fig .fig { max-width: 520px; }
+  .facts-fig-left .fig, .facts-fig-slim .fig { max-width: 280px; }
   .hero-media { position: relative; inset: auto; width: 100%; height: clamp(180px, 40cqw, 300px); }
   .hero-media::after { background: linear-gradient(0deg, var(--ink) 0%, rgba(11, 35, 71, 0.1) 60%); }
   .hero-inner { padding-top: 24px; }
@@ -575,7 +587,7 @@ html:not(.js) .js-only { display: none; }
 }
 @container page (max-width: 620px) {
   .page-hero { background: linear-gradient(180deg, var(--tint) 0%, #fff 100%); }
-  .g2, .g3, .news, .board, .fig-row, .facts, .form { grid-template-columns: 1fr; }
+  .g2, .g3, .news, .board, .fig-row, .facts, .facts-fig .facts, .form { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }
   .person { grid-template-columns: 1fr; gap: 16px; }
   .person img { width: 96px; height: 96px; }
