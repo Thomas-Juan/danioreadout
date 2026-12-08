@@ -610,18 +610,17 @@ html:not(.js) .js-only { display: none; }
    (Windows with "animation effects" off, as on many university computers): it is short and starts only
    when the visitor touches the logo. */
 .brand img { transform-origin: 35% 60%; }
-.brand:hover img, .brand:active img, .brand:focus-visible img { animation: flinch 0.7s cubic-bezier(0.3, 0.7, 0.3, 1) 1; }
+.brand:hover img, .brand:active img, .brand:focus-visible img { animation: flinch 0.5s cubic-bezier(0.3, 0.7, 0.3, 1) 1; }
 @keyframes flinch {
   0% { transform: none; }
-  10% { transform: translateX(-7px) rotate(-10deg) scale(0.9); }
-  26% { transform: translateX(15px) rotate(8deg) scale(1.1); }
-  44% { transform: translateX(-7px) rotate(-5deg) scale(0.97); }
-  62% { transform: translateX(5px) rotate(3deg) scale(1.02); }
-  80% { transform: translateX(-2px) rotate(-1deg); }
+  14% { transform: translateX(-3px) rotate(-4deg) scale(0.96); }
+  36% { transform: translateX(6px) rotate(3deg) scale(1.04); }
+  62% { transform: translateX(-2px) rotate(-1.5deg); }
+  82% { transform: translateX(1px) rotate(0.5deg); }
   100% { transform: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .brand:hover img, .brand:active img, .brand:focus-visible img { animation-duration: 0.7s !important; }
+  .brand:hover img, .brand:active img, .brand:focus-visible img { animation-duration: 0.5s !important; }
 }
 /* the fish on the "page not found" page swims across and comes back round */
 .swim { position: relative; height: 64px; margin-top: 30px; overflow: hidden; }
