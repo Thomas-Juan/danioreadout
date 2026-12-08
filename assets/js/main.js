@@ -117,6 +117,78 @@
   }
 
   /* ------------------------------------------------------------------
+     Publications: a selection is shown first. Typing searches every
+     paper (title, authors, journal, year); the buttons choose a period.
+     Only a few are shown at a time. Without this script the page lists
+     every paper.
+     ------------------------------------------------------------------ */
+  var pubFinder = document.getElementById('pub-finder');
+  var pubQ = document.getElementById('pub-q');
+  var pubList = document.getElementById('pub-list');
+  var pubStatus = document.getElementById('pub-status');
+  var pubMore = document.getElementById('pub-more');
+  if (pubFinder && pubQ && pubList && pubStatus && pubMore) {
+    var PUB_STEP = 8;
+    var pubItems = Array.prototype.slice.call(pubList.children);
+    var pubChips = Array.prototype.slice.call(pubFinder.querySelectorAll('.pub-chip'));
+    /* so that "Gorniok" finds "Górniok" */
+    var fold = function (s) {
+      s = s.toLowerCase();
+      return s.normalize ? s.normalize('NFD').replace(/[̀-ͯ]/g, '') : s;
+    };
+    var pubTexts = pubItems.map(function (li) { return fold(li.textContent); });
+    var pubView = 'pick';
+    var pubLimit = PUB_STEP;
+    var drawPubs = function () {
+      var words = fold(pubQ.value).split(/\s+/).filter(Boolean);
+      var span = pubView.split('-');
+      var hits = 0;
+      pubItems.forEach(function (li, i) {
+        var ok = words.every(function (w) { return pubTexts[i].indexOf(w) !== -1; });
+        if (ok && pubView === 'pick') ok = li.classList.contains('is-pick');
+        else if (ok && pubView !== 'all') {
+          var y = Number(li.getAttribute('data-year'));
+          ok = y >= Number(span[0]) && y <= Number(span[1]);
+        }
+        if (ok) hits += 1;
+        li.hidden = !ok || hits > pubLimit;
+      });
+      pubChips.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-view') === pubView)); });
+      pubList.hidden = hits === 0;
+      pubMore.hidden = hits <= pubLimit;
+      if (hits > pubLimit) pubMore.textContent = 'Show ' + Math.min(PUB_STEP, hits - pubLimit) + ' more';
+      var shown = Math.min(hits, pubLimit);
+      if (!hits) pubStatus.textContent = 'No paper matches. Try one word, such as an author’s family name or a gene.';
+      else if (pubView === 'pick') pubStatus.textContent = 'A selection of ' + hits + ' of the ' + pubItems.length + ' papers. Search, or choose a period, to see the others.';
+      else pubStatus.textContent = (shown < hits ? 'Showing ' + shown + ' of ' + hits : hits) + (hits === 1 ? ' paper' : ' papers') + (words.length ? ' matching your search' : '') + ', newest first.';
+    };
+    pubQ.addEventListener('input', function () {
+      if (pubView === 'pick' && pubQ.value.trim()) pubView = 'all';
+      pubLimit = PUB_STEP;
+      drawPubs();
+    });
+    pubChips.forEach(function (b) {
+      b.addEventListener('click', function () {
+        pubView = b.getAttribute('data-view');
+        if (pubView === 'pick') pubQ.value = '';
+        pubLimit = PUB_STEP;
+        drawPubs();
+      });
+    });
+    pubMore.addEventListener('click', function () {
+      var first = pubItems.filter(function (li) { return li.hidden; });
+      pubLimit += PUB_STEP;
+      drawPubs();
+      /* keep the keyboard where the new papers begin */
+      var next = first.filter(function (li) { return !li.hidden; })[0];
+      var link = next && next.querySelector('a');
+      if (link) link.focus({ preventScroll: true });
+    });
+    drawPubs();
+    pubFinder.classList.add('is-ready');
+  }
+
+  /* ------------------------------------------------------------------
      History timeline: hovering, focusing or tapping a year shows its
      details in the panel under the line. The arrows step through the years.
      ------------------------------------------------------------------ */

@@ -166,7 +166,7 @@ a[href^="http"]:not(.btn):not(.plain)::after { content: "\2197"; display: inline
 .side-foot::before { content: ""; display: block; height: 1px; margin-bottom: 12px; background: var(--line); }
 .side-foot a { font-weight: 600; text-decoration: none; }
 .side-foot a:hover { text-decoration: underline; }
-@media (max-height: 699px) { .side-foot { display: none; } }
+@media (max-height: 759px) { .side-foot { display: none; } }
 
 .page { margin-left: var(--side-w); min-width: 0; container: page / inline-size; }
 
@@ -386,11 +386,35 @@ tbody tr:last-child > * { border-bottom: 0; }
 .news a:hover { color: var(--blue-deep); text-decoration: underline; }
 .news p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 
-.pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
-.pubs li { background: #fff; border: var(--stroke); border-radius: var(--r); padding: 22px 26px; box-shadow: var(--shadow-sm); }
-.pubs .pub-title { font: 600 1.1rem/1.35 var(--font-body); color: var(--ink); margin-bottom: 6px; }
-.pubs .pub-authors { color: var(--muted); font-size: 0.94rem; margin-bottom: 6px; }
-.pubs .pub-ref { margin: 0; font-size: 0.94rem; }
+/* publications: the numbers, then a list that shows a selection until someone searches */
+.pub-stats { margin-bottom: clamp(30px, 4vw, 46px); box-shadow: var(--shadow-sm); }
+.pub-tools { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px 24px; align-items: end; margin-bottom: 14px; }
+.pub-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.pub-chip { padding: 11px 16px; border: 1px solid var(--line-strong); border-radius: 999px; background: #fff; font: 600 0.92rem/1.2 var(--font-body); color: var(--ink); cursor: pointer; transition: background 0.15s, border-color 0.15s, color 0.15s; }
+.pub-chip:hover { border-color: var(--blue-deep); color: var(--blue-deep); }
+.pub-chip[aria-pressed="true"] { background: var(--blue-deep); border-color: var(--blue-deep); color: #fff; }
+.pub-status { margin: 0 0 12px; color: var(--muted); font-size: 0.94rem; }
+.pubs { list-style: none; margin: 0; padding: 0; background: #fff; border: var(--stroke); border-radius: var(--r); box-shadow: var(--shadow-sm); overflow: hidden; }
+.pubs li { padding: 16px 24px 17px; box-shadow: 0 -1px 0 var(--line); }
+.pubs li[hidden], .pubs[hidden] { display: none; }
+/* before the script has drawn the list, show what it will show: the selection */
+html.js .pub-finder:not(.is-ready) .pubs li:not(.is-pick) { display: none; }
+.pubs .pub-title { font: 600 1.04rem/1.35 var(--font-body); color: var(--ink); margin-bottom: 4px; }
+.pubs .pub-authors { color: var(--muted); font-size: 0.92rem; margin-bottom: 4px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.pubs .pub-ref { margin: 0; font-size: 0.92rem; }
+.pub-tag { display: inline-block; margin-left: 6px; padding: 2px 9px; border-radius: 999px; font: 600 0.72rem/1.5 var(--font-body); letter-spacing: 0.03em; white-space: nowrap; }
+.pub-tag-list { background: var(--tint-2); color: var(--blue-deep); }
+.pub-tag-named { background: #e2f7ec; color: var(--gfp-ink); }
+.pub-more { margin-top: 16px; }
+.pub-more[hidden] { display: none; }
+.pub-note { margin: 18px 0 0; max-width: 860px; color: var(--muted); font-size: 0.88rem; line-height: 1.55; }
+@container page (max-width: 860px) {
+  .pub-tools { grid-template-columns: 1fr; }
+}
+@media print {
+  .pub-tools, .pub-more, .pub-status { display: none; }
+  .pubs li[hidden] { display: block; }
+}
 
 .video-card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 22px; padding: 26px 28px; border-radius: var(--r); background: #fff; border: var(--stroke); box-shadow: var(--shadow-sm); }
 .video-card .play { display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; background: var(--ink); color: #fff; }
@@ -581,16 +605,23 @@ html:not(.js) .js-only { display: none; }
   mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.55) 45%, transparent 92%);
   opacity: 0.75;
 }
-/* the logo flinches like a startled zebrafish when the pointer touches it, on a click, and on keyboard focus */
-.brand img { transform-origin: 30% 60%; }
-.brand:hover img, .brand:active img, .brand:focus-visible img { animation: flinch 0.5s cubic-bezier(0.3, 0.7, 0.3, 1) 1; }
+/* the logo flinches like a startled zebrafish when the pointer touches it, on a click, and on keyboard focus.
+   Asked for by the user, so unlike the other motion it also runs when the system asks for reduced motion
+   (Windows with "animation effects" off, as on many university computers): it is short and starts only
+   when the visitor touches the logo. */
+.brand img { transform-origin: 35% 60%; }
+.brand:hover img, .brand:active img, .brand:focus-visible img { animation: flinch 0.7s cubic-bezier(0.3, 0.7, 0.3, 1) 1; }
 @keyframes flinch {
   0% { transform: none; }
-  14% { transform: translateX(-3px) rotate(-5deg) scale(0.96); }
-  34% { transform: translateX(7px) rotate(3.5deg) scale(1.04); }
-  56% { transform: translateX(-2px) rotate(-1.5deg); }
-  78% { transform: translateX(1px) rotate(0.5deg); }
+  10% { transform: translateX(-7px) rotate(-10deg) scale(0.9); }
+  26% { transform: translateX(15px) rotate(8deg) scale(1.1); }
+  44% { transform: translateX(-7px) rotate(-5deg) scale(0.97); }
+  62% { transform: translateX(5px) rotate(3deg) scale(1.02); }
+  80% { transform: translateX(-2px) rotate(-1deg); }
   100% { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brand:hover img, .brand:active img, .brand:focus-visible img { animation-duration: 0.7s !important; }
 }
 /* the fish on the "page not found" page swims across and comes back round */
 .swim { position: relative; height: 64px; margin-top: 30px; overflow: hidden; }
